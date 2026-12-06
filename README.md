@@ -77,3 +77,7 @@ Try this fictional transcript in a fresh chat with Voice Trimmer selected or the
 > Um, please tell Sam we’re meeting at Gate 2 at 8:15 am on Friday. Gate 2 only, please. Can you send the map?
 
 The reply should keep Sam, Friday at 8:15 am, the Gate 2 requirement and the question about the map. It should return just the rewritten message.
+
+### Verified in v0.1.0
+
+The public Skill ZIP installed the exact original instructions in disposable Codex and Claude Code projects. Claude Code installed the plugin from the GitHub marketplace. Codex found Voice Trimmer in the published marketplace and passed the fictional transcript check. The ChatGPT and Claude chat routes follow their official setup guides. Run the sample in your own workspace and on your intended device to confirm access there.
