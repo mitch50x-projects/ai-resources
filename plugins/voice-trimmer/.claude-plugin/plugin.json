@@ -1,0 +1,10 @@
+{
+  "name": "voice-trimmer",
+  "version": "0.1.0",
+  "description": "Condense voice-note transcripts while preserving important details and context.",
+  "author": {
+    "name": "mitch50x-projects"
+  },
+  "repository": "https://github.com/mitch50x-projects/ai-resources",
+  "skills": "./skills/"
+}

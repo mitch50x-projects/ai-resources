@@ -1,0 +1,20 @@
+{
+  "name": "mitch50x-ai-resources",
+  "interface": {
+    "displayName": "AI Resources"
+  },
+  "plugins": [
+    {
+      "name": "voice-trimmer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/voice-trimmer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "mitch50x-ai-resources",
+  "description": "Reusable instructions and plugins for AI assistants.",
+  "owner": {
+    "name": "mitch50x-projects"
+  },
+  "plugins": [
+    {
+      "name": "voice-trimmer",
+      "source": "./plugins/voice-trimmer",
+      "description": "Condense voice-note transcripts while preserving important details and context."
+    }
+  ]
+}

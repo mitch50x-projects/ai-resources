@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "voice-trimmer",
+  "version": "0.1.0",
+  "description": "Condense voice-note transcripts while preserving important details and context.",
+  "author": {
+    "name": "mitch50x-projects"
+  },
+  "repository": "https://github.com/mitch50x-projects/ai-resources",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Voice Trimmer",
+        "shortDescription": "Trim voice notes",
+        "longDescription": "Turn dictated or pasted transcripts into clear, concise text while keeping the important details, context and tone.",
+        "developerName": "mitch50x-projects",
+        "category": "Productivity",
+        "defaultPrompt": "condense this message without removing any important details or context:"
+      }
+    }
+  }
+}
